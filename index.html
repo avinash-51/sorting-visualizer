@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorting Visualiser</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark text-light">
+  <div class="container mt-4">
+    <h2 class="text-center mb-4">Sorting Visualizer</h2>
+
+    <div class="row g-3 align-items-end mb-4">
+      
+      <div class="col-auto">
+        <button class='btn btn-primary' id='randombtn' onclick="genArray()">random</button>
+    </div>
+
+    <div class="col-auto">
+        <button class='btn btn-success'  id='startbtn' onclick="startSort()">start sort</button>
+    </div>
+
+    <div class="col-auto">
+        <button class='btn btn-danger'  id='resetbtn' onclick="resetArray()">reset sort</button>
+    </div>
+
+    <div class="col-auto">
+        <button class='btn btn-danger w-100' id="startpausebtn" type='button'>start/pause</button>
+    </div>
+
+    
+
+    <div class="col">
+        <label class='form-label' for="sizeSlider">ArraySize: <span id="sizeValue">30</span></label>
+      <input class='form-range' type="range" min="10" max="100" value="30" id="sizeSlider">
+    </div>
+      
+    <div class="col">
+        <label class='form-label' for="speedSlider">Speed</label>
+      <input class='form-range' type="range" min="10" max="150" value="50" id="speedSlider">
+    </div>
+      
+    
+    <div class="col-auto mb-3" style="min-width: 200px">
+        <label for="algorithm" class="form-label">Select an algorithm</label>
+        <select id="algorithm" class="form-select w-20">
+          <option value="" disabled selected>--Select an algorithm--</option>
+          <option value="bubble">Bubble Sort</option>
+          <option value="selection">Selection Sort</option>
+          <option value="quick">Quick Sort</option>
+          <option value="insertion">Insertion Sort</option>
+          <option value="merge">Merge Sort</option>
+        </select>
+    </div>
+
+    <div id="bars" class="bars-container d-flex align-items-end" ></div>
+
+
+  </div>
+  <footer class="text-center  mt-4">
+      Made by Avinash
+    </div>
+    
+  </footer>
+  <script src="utils.js"></script>
+  <script src="sorts/bubble.js"></script>
+  <script src="sorts/quick.js"></script>
+  <script src="sorts/insertion.js"></script>
+  <script src="sorts/selection.js"></script>
+  <script src="sorts/merge.js"></script>
+  <script src="main.js"></script>
+  
+</body>
+
+</html>

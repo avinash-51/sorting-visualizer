@@ -1,0 +1,49 @@
+
+.bars-container{
+    height:400px;
+    
+    border: 2px solid #e77935;
+    background-color: #6be7c6
+}
+
+.bar{
+    width:10px;
+    background-color: lightblue;
+     border: 2px solid #144a79;
+    border-radius: 8px 8px 0 0;
+    margin:0 1px;
+    gap:1px;
+}
+
+.bar {
+  flex: 1;
+}
+.bar {
+    transition: height 0.2s ease, background-color 0.2s ease;
+}
+
+.bar.swap {
+    background-color: red;
+}
+
+.bar.compare {
+    background-color: yellow;
+}
+
+
+
+.bar.sorted {
+    background-color: limegreen;
+}
+
+/* FIX invisible selected value in dropdown */
+select,
+select option {
+  color: #000 !important;
+}
+
+select.form-select {
+  background-color: #fff !important;
+}
+
+
